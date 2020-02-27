@@ -10,7 +10,7 @@ En "linked list" fungerar genom noder. Noderna har information om vad den själv
 En "forloop" användes som gjorde det möjligt för att placera in nya nodes i den länkade listan. 
 En "if-sats" gjorde det möjligt för noder att kunna tas bort. If satsen gjorde att ifall noden var tom skulle ett felmeddelande visas.
 En "extend" användes för att göra det möjligt för en "class" att kunna ta kod från en annan "class". Extend användes på detta sätt "public class Queue extends LinkedList {" vilket gör det möjligt för queue classen att greppa kod från classen "Linked List". 
-Först kopierades alla kod filer in i inteliJ. Sedan skrevs en forloop in i "linked list" och därefter skrevs koden för Node removeFirst. Sedan gjodes class "queue". I slutet så felkördes koden 
+Först kopierades alla kod filer in i inteliJ. Sedan skrevs en forloop in i "linked list" och därefter skrevs koden för Node removeFirst. Sedan gjodes class "queue". I slutet så felkördes koden för att säkerställa så att allt fungerade som det ska. 
 
 Här beskriver du den teknik du har använt och motiverar detta.
 Berätta om ditt planeringsarbete.
