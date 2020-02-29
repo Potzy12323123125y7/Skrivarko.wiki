@@ -7,19 +7,21 @@ Syftet med arbetet är att skapa en "Srivarkö" vilket är uppbyggd av en linked
 
 ## Bakgrund
 En "linked list" fungerar genom noder. Noderna har information om vad den själv är men också information om noden som är framför den. (Node.next). Det här gör det möjligt för noderna att bestå av nummer/strängar. I det här fallet så var noderna av strängar, (public class Node {    String data;). 
+Utförande: Först kopierades all kod in i inteliJ. Eftersom att jag inte hade någon aning om vad en "skirvarkö" var för något så började jag istället att läsa på mig om ämnet. Men efter ett tag så förstod jag att det här egentligen inte skulle få mig att kunna skriva en skrivarkö så valde jag att istället fråga min klasskamrater. Det var då som Malte förklarade om vad en skrivarkö var. Det som sedan hände var att Malte förklarade sin kod och hur den fungerade. Det var gjorde att jag förstod lite mer men fortfarande inte allt som han hade skrivit. Jag tittade närmare på hans kod och eftersom att han redan hade förklarat allt så förstod jag typ varför allt fungerade som det gjorde. (Jag säger typ för att jag förstår hur det fungerar men jag är inte lika säker på att jag kan koda det.) I slutet så felkördes koden för att säkerställa så att allt fungerade som det ska. (vilket den gjorde efter att linkedlistTest redigerades lite.)
+
 En "forloop" användes som gjorde det möjligt för att placera in nya nodes i den länkade listan. 
 En "if-sats" gjorde det möjligt för noder att kunna tas bort. If satsen gjorde att ifall noden var tom skulle ett felmeddelande visas.
 En "extend" användes för att göra det möjligt för en "class" att kunna ta kod från en annan "class". Extend användes på detta sätt "public class Queue extends LinkedList {" vilket gör det möjligt för queue classen att greppa kod från classen "Linked List". 
-Först kopierades alla kod filer in i inteliJ. Sedan skrevs en forloop in i "linked list" och därefter skrevs koden för Node removeFirst. Sedan gjodes class "queue". I slutet så felkördes koden för att säkerställa så att allt fungerade som det ska. 
 
-Här beskriver du den teknik du har använt och motiverar detta.
-Berätta om ditt planeringsarbete.
-Redovisa din planering och dess delar.
+## Positiva erfarenheter
+Något som var positivt var att jag behövde googla och hitta fakta själv. Det här är bra för att jag lär mig att hitta information som jag själv kan använda och som kan hjälpa mig koda bättre. Det gör att jag också blir bättre på att hitta material på internet. Det var också bra att Malte kunde förklara varför saker fungerade och hur hans kod var uppbyggd. När något förklarar hur sin kod fungerar så förstår man ganska bra hur saker fungerar och det här kan ju också vara bra då man får lära sig hur andra som är bättre än en själv kodar. Ifall man inte kan lösa något själv så är det ju bättre att försöka förstå hur andra har löst uppgiften och det var det som jag gjorde i det här fallet.
 
-Positiva erfarenheter
-Här beskriver du vad som har gått bra i ditt projekt och analyserar varför.
+
 Negativa erfarenheter
 Här beskriver du det som du anser har gått mindre bra med ditt projekt och analyserar hur du kan undvika detta i framtida projekt.
-Sammanfattning
-Här redovisar du dina slutsatser, erfarenheter och lärdomar. Reflektera över din produkt och dess/dina utvecklingsmöjligheter.
-Vad kan vidareutvecklas och finns det utrymme att bygga vidare på projektet.
+Egentligen har jag ju inte skrivit något själv utan istället har jag försökt förstå hur andra löst uppgiften. Det här är ju bättre än att inte göra något alls men det är ju fortfarande inte optimalt. Jag hade ju gärna vilat skriva kod själv men eftersom att jag inte riktigt förstod vad som skulle göras eller vad en skrivarkö var så var det inte helt enkelt. 
+Jag försökte ju även söka information på internet men det här gav mig inte så mycket heller. Det som jag tänkte på när arbetet var inlämnat var att jag hade kunnat titta på någon Youtube video om "skrivarköer" eller typ om "linked list". Det hade förmodligen gjort att jag hade förstått lite mer om vad det var jag skulle göra. Jag tycker inte att jag direkt arbetade dåligt för under lektionerna så gjorde jag inget som var bortkastat. Det enda som kanske var onödigt var när jag läste om linked list osv på (http://math.hws.edu/javanotes/) för det gjorde inte att jag förstod något mer om linked data än vad jag redan gjorde. Det var helt enkelt för mycket för mig att läsa under den korta tiden som jag hade uppgiften. 
+## Sammanfattning
+Några saker som jag kommer att ta med mig från detta moment handlar just om att kolla på youtube videor. Det är förmodligen användbart ifall jag inte kan komma på hur jag själv ska koda något. En annan sak som jag redan brukade göra var ju att fråga mina klasskamrater ifall jag inte förstod eller inte visste vad jag borde göra. Jag kommer att ta med mig det där med "Extend" eftersom att det kanske kommer att vara användbart i framtiden. Något som jag anser att jag behöver arbeta på är att få mer kod känsla. Alltså att jag ska blir bättre på att koda typ och jag anser att ifall jag börjar koda mer så kommer jag ju att bli bättre på det här. 
+
+Youtube videor kan också hjälpa mig att få mer förståelse för hur man skriver kod. Koden som jag lämnade in är ju inte heller kommenterad det här beror på att jag inte riktigt hann med detta. Jag kommenterade ändå det som jag anser var de viktigaste delarna i koden och som var i störst behov av att bli kommenterade. Jag förstår till största säkerhet hur koden fungerar men jag är fortfarande lite osäker ifall jag skulle kunna koda den själv i nuet. Det här är för att jag vet hur koden borde se ut men jag är inte säker på att jag har tillräckligt med kunskaper för att kunna skriva den. Det här är varför jag anser att jag behöver få mer kodvana på något sätt. 
